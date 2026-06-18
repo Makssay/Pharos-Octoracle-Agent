@@ -1,0 +1,5 @@
+{
+  "goal": "Inspect Pharos mainnet contract 0xd285e37678f07631f33eb99927eb3ff0591a12d7 before interaction",
+  "expectedIntent": "contract_debug",
+  "expectedRisk": "read_only"
+}

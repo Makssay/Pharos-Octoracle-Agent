@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Octoracle Chat | Pharos Onchain Operations Agent</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body class="chat-page-body">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Octoracle home">
+        <img src="/assets/pharos-logo.png" alt="Pharos logo">
+        <span>
+          <strong>Octoracle</strong>
+          <small>Pharos onchain operations agent</small>
+        </span>
+      </a>
+    </header>
+
+    <main>
+      <section id="agent-chat" class="agent-chat-page">
+        <div class="chat-heading">
+          <div>
+            <p class="eyebrow">Command deck</p>
+            <h1>Talk to Octoracle</h1>
+          </div>
+          <div class="wallet-strip">
+            <div>
+              <strong id="wallet-status">Wallet not connected</strong>
+              <span id="wallet-hint">Connect wallet to use its address in prompts. Private keys stay server-side.</span>
+            </div>
+            <button id="wallet-connect-chat" class="ghost-button" type="button">Connect wallet</button>
+          </div>
+        </div>
+
+        <div class="chat-shell">
+          <div id="messages" class="messages" aria-live="polite">
+            <article class="message agent">
+              <div class="message-meta">
+                <strong>Octoracle</strong>
+                <span>ready</span>
+              </div>
+              <div class="message-body">
+                Send a Pharos goal. Read-only tasks run immediately. Onchain writes first return a plan, then require approval.
+              </div>
+            </article>
+          </div>
+
+          <form id="goal-form" class="composer">
+            <textarea id="goal" name="goal" rows="3" placeholder="Audit wallet 0xf337687dD73c1A13EFE39393a000f55a95B1ac54 across Pharos mainnet and testnet"></textarea>
+            <div class="composer-actions">
+              <p class="composer-note">Enter sends. Shift+Enter adds a new line.</p>
+              <div class="action-buttons">
+                <button id="execute-button" class="danger-button" type="button" hidden>Approve execution</button>
+                <button id="run-button" class="primary-button" type="submit">Send</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

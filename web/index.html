@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Octoracle | Pharos Onchain Operations Agent</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Octoracle home">
+        <img src="/assets/pharos-logo.png" alt="Pharos logo">
+        <span>
+          <strong>Octoracle</strong>
+          <small>Pharos onchain operations agent</small>
+        </span>
+      </a>
+      <a class="primary-button" href="/chat.html">Open agent</a>
+    </header>
+
+    <main id="home">
+      <section class="hero-section">
+        <div class="hero-content">
+          <p class="eyebrow">Built on Pharos Skill Engine</p>
+          <h1>Octoracle</h1>
+          <p class="hero-copy">
+            A strict AI agent interface for Pharos wallet checks, transaction diagnosis,
+            contract review, guarded token launches, ProsPixel plans, and ABI-to-skill generation.
+          </p>
+          <a class="primary-button large" href="/chat.html">Open agent chat</a>
+        </div>
+
+        <aside class="agent-panel" aria-label="Agent readiness">
+          <img src="/assets/octoracle-mascot.png" alt="Octoracle mascot">
+          <div>
+            <strong>Read-only first</strong>
+            <span>Mainnet writes require explicit approval.</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section-band summary-band">
+        <div class="section-heading">
+          <p class="eyebrow">Agent scope</p>
+          <h2>One interface for reusable Pharos skills.</h2>
+          <p>
+            Octoracle routes plain-language requests into local Skills, runs public preflight checks,
+            and returns an audit trail. The agent is designed to be composable: each Skill can work
+            alone, and the agent coordinates them when a larger workflow needs it.
+          </p>
+        </div>
+
+        <dl class="scope-list">
+          <div>
+            <dt>Read</dt>
+            <dd>Wallet balances, nonces, gas readiness, contract bytecode, ABI metadata, explorer receipts.</dd>
+          </div>
+          <div>
+            <dt>Plan</dt>
+            <dd>ERC20 launch parameters, ProsPixel batches, contract interaction templates, safe next steps.</dd>
+          </div>
+          <div>
+            <dt>Execute</dt>
+            <dd>Guarded mainnet writes only after the user approves execution in the chat.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section-band skill-band" id="skills">
+        <div class="section-heading compact">
+          <p class="eyebrow">Skill stack</p>
+          <h2>Pharos Skill Engine plus custom skills.</h2>
+        </div>
+
+        <div class="skill-table" role="table" aria-label="Octoracle skill stack">
+          <div class="skill-row header" role="row">
+            <span role="columnheader">Skill</span>
+            <span role="columnheader">Role</span>
+            <span role="columnheader">Link</span>
+          </div>
+          <div class="skill-row" role="row">
+            <span role="cell">Pharos Skill Engine</span>
+            <span role="cell">Network constants, RPC endpoints, explorers, token addresses.</span>
+            <a role="cell" href="https://github.com/PharosNetwork/pharos-skill-engine" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+          <div class="skill-row" role="row">
+            <span role="cell">Wallet Activity Auditor</span>
+            <span role="cell">Wallet readiness, balances, activity score, CSV batch audits.</span>
+            <span role="cell" class="inline-links">
+              <a href="https://github.com/Makssay/pharos-wallet-activity-auditor" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.youtube.com/watch?v=DcQ4NzBQ79Q" target="_blank" rel="noreferrer">Demo</a>
+            </span>
+          </div>
+          <div class="skill-row" role="row">
+            <span role="cell">ERC20 Launch Agent</span>
+            <span role="cell">Token plans, generated launch projects, guarded deployment flow.</span>
+            <span role="cell" class="inline-links">
+              <a href="https://github.com/Makssay/pharos-erc20-launch-agent" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.youtube.com/watch?v=pjgB22D_uOI" target="_blank" rel="noreferrer">Demo</a>
+            </span>
+          </div>
+          <div class="skill-row" role="row">
+            <span role="cell">ProsPixel Painter Agent</span>
+            <span role="cell">Image, text, shape, and bounded pixel-painting plans.</span>
+            <span role="cell" class="inline-links">
+              <a href="https://github.com/Makssay/pharos-prospixel-painter-agent" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.youtube.com/watch?v=F-R0jlqGpH8" target="_blank" rel="noreferrer">Demo</a>
+            </span>
+          </div>
+          <div class="skill-row" role="row">
+            <span role="cell">Failed Transaction Doctor</span>
+            <span role="cell">Receipt, revert, selector, gas, and calldata diagnosis.</span>
+            <span role="cell" class="inline-links">
+              <a href="https://github.com/Makssay/pharos-failed-transaction-doctor" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.youtube.com/watch?v=De0jrYfYZH8" target="_blank" rel="noreferrer">Demo</a>
+            </span>
+          </div>
+          <div class="skill-row" role="row">
+            <span role="cell">Contract Debugging Helper</span>
+            <span role="cell">Bytecode, proxy slots, ABI, metadata, and risky method checks.</span>
+            <span role="cell" class="inline-links">
+              <a href="https://github.com/Makssay/pharos-contract-debugging-helper" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.youtube.com/watch?v=k9hJP0dh6V8" target="_blank" rel="noreferrer">Demo</a>
+            </span>
+          </div>
+          <div class="skill-row" role="row">
+            <span role="cell">ABI-to-Agent Skill Generator</span>
+            <span role="cell">Turns ABI or verified contract metadata into agent-ready Skills.</span>
+            <span role="cell" class="inline-links">
+              <a href="https://github.com/Makssay/pharos-abi-to-agent-skill-generator" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.youtube.com/watch?v=fHmKrltlq3E" target="_blank" rel="noreferrer">Demo</a>
+            </span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  </body>
+</html>

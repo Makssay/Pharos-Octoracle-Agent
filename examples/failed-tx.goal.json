@@ -1,0 +1,5 @@
+{
+  "goal": "Diagnose why this Pharos transaction failed: 0xffa0b64fc62734873951e89ecba0917442573fea714f8fce84b72a7641a54d95",
+  "expectedIntent": "failed_tx_diagnosis",
+  "expectedRisk": "read_only"
+}

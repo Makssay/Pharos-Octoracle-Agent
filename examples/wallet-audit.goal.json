@@ -1,0 +1,5 @@
+{
+  "goal": "Audit wallet 0xf337687dD73c1A13EFE39393a000f55a95B1ac54 across Pharos mainnet and testnet",
+  "expectedIntent": "wallet_audit",
+  "expectedRisk": "read_only"
+}

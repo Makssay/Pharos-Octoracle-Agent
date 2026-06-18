@@ -1,0 +1,5 @@
+{
+  "goal": "Plan an ERC20 launch on Pharos mainnet. Name: Octoracle Demo Token. Symbol: OCTO. Supply: 1000000. Owner: 0xf337687dD73c1A13EFE39393a000f55a95B1ac54. Deployer: 0xf337687dD73c1A13EFE39393a000f55a95B1ac54.",
+  "expectedIntent": "erc20_launch",
+  "expectedRisk": "write_capable_plan"
+}

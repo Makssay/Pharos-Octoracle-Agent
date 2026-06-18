@@ -1,0 +1,44 @@
+{
+  "skills": {
+    "pharos-skill-engine": {
+      "path": "pharos-skill-engine",
+      "role": "network constants and base Pharos actions"
+    },
+    "pharos-wallet-activity-auditor": {
+      "path": "pharos-wallet-activity-auditor",
+      "script": "scripts/audit-wallet.mjs",
+      "intent": "wallet_audit",
+      "risk": "read_only"
+    },
+    "pharos-erc20-launch-agent": {
+      "path": "pharos-erc20-launch-agent",
+      "script": "scripts/launch-erc20.mjs",
+      "intent": "erc20_launch",
+      "risk": "write_capable"
+    },
+    "pharos-prospixel-painter-agent": {
+      "path": "pharos-prospixel-painter-agent",
+      "script": "scripts/prospixel-painter.mjs",
+      "intent": "prospixel_action",
+      "risk": "write_capable"
+    },
+    "pharos-failed-transaction-doctor": {
+      "path": "pharos-failed-transaction-doctor",
+      "script": "scripts/doctor-tx.mjs",
+      "intent": "failed_tx_diagnosis",
+      "risk": "read_only"
+    },
+    "pharos-contract-debugging-helper": {
+      "path": "pharos-contract-debugging-helper",
+      "script": "scripts/debug-contract.mjs",
+      "intent": "contract_debug",
+      "risk": "read_only"
+    },
+    "pharos-abi-to-agent-skill-generator": {
+      "path": "pharos-abi-to-agent-skill-generator",
+      "script": "scripts/generate-abi-agent.mjs",
+      "intent": "abi_skill_generation",
+      "risk": "read_only"
+    }
+  }
+}

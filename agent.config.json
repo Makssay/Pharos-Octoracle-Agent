@@ -1,0 +1,20 @@
+{
+  "name": "Octoracle",
+  "displayName": "Octoracle - Pharos Onchain Operations Agent",
+  "description": "A chat-based agent that routes user intent into safe Pharos wallet checks, contract debugging, token launches, ProsPixel actions, failed transaction recovery, and ABI-to-skill generation.",
+  "defaultNetwork": "mainnet",
+  "skillsRoot": "../.agents/skills",
+  "model": {
+    "enabled": true,
+    "provider": "openai-compatible",
+    "defaultModel": "qwen3.7-plus",
+    "cheapModel": "deepseek-v4-flash",
+    "safetyReviewModel": "qwen3.7-plus",
+    "baseUrlEnv": "OCTORACLE_MODEL_BASE_URL",
+    "apiKeyEnv": "OCTORACLE_API_KEY"
+  },
+  "audit": {
+    "enabled": true,
+    "directory": "reports"
+  }
+}

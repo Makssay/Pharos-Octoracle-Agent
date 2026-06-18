@@ -1,0 +1,32 @@
+{
+  "mode": "strict",
+  "billing": {
+    "enabled": true,
+    "currency": "credits",
+    "freeReadOnly": true,
+    "prices": {
+      "wallet_audit": 0,
+      "failed_tx_diagnosis": 5,
+      "contract_debug": 10,
+      "abi_skill_generation": 10,
+      "erc20_launch_plan": 15,
+      "erc20_deploy": 25,
+      "prospixel_plan": 10,
+      "prospixel_execute": 20
+    }
+  },
+  "execution": {
+    "defaultDryRun": true,
+    "requireConfirmationForWrites": true,
+    "mainnetConfirmationPhrase": "CONFIRM_MAINNET_EXECUTION",
+    "allowMainnetWrites": true,
+    "allowTestnetWrites": true,
+    "maxNativeSpendDefault": "0.05",
+    "maxProsPixelPixelsDefault": 400,
+    "noPrivateKeyInChat": true,
+    "saveAuditTrail": true
+  },
+  "blockedCoreModules": [
+    "pharos-dex-swap-agent"
+  ]
+}
